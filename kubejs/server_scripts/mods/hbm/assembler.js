@@ -17,7 +17,7 @@ ServerEvents.recipes(e => {
             },
             {
                 "count": 8,
-                "ingredient": "#c:fine_wires/copper"
+                "ingredient": "#c:wires/copper"
             }
         ],
         "name": "ass.1kstorage",
@@ -47,7 +47,7 @@ ServerEvents.recipes(e => {
             },
             {
                 "count": 16,
-                "ingredient": "#c:fine_wires/copper"
+                "ingredient": "#c:wires/copper"
             }
         ],
         "name": "ass.4kstorage",
@@ -76,7 +76,7 @@ ServerEvents.recipes(e => {
             },
             {
                 "count": 24,
-                "ingredient": "#c:fine_wires/lead"
+                "ingredient": "#c:wires/lead"
             }
         ],
         "name": "ass.16kstorage",
@@ -106,7 +106,7 @@ ServerEvents.recipes(e => {
             },
             {
                 "count": 32,
-                "ingredient": "#c:fine_wires/lead"
+                "ingredient": "#c:wires/lead"
             }
         ],
         "name": "ass.64kstorage",
@@ -135,7 +135,7 @@ ServerEvents.recipes(e => {
             },
             {
                 "count": 48,
-                "ingredient": "#c:fine_wires/gold"
+                "ingredient": "#c:wires/gold"
             }
         ],
         "name": "ass.256kstorage",
@@ -166,11 +166,11 @@ ServerEvents.recipes(e => {
             },
             {
                 "count": 64,
-                "ingredient": "#c:fine_wires/magnetized_tungsten"
+                "ingredient": "#c:wires/magnetized_tungsten"
             },
             {
                 "count": 24,
-                "ingredient": "#c:fine_wires/magnetized_tungsten"
+                "ingredient": "#c:wires/magnetized_tungsten"
             }
         ],
         "name": "ass.Singularitystorage",
@@ -201,11 +201,11 @@ ServerEvents.recipes(e => {
             },
             {
                 "count": 64,
-                "ingredient": "#c:fine_wires/magnetized_tungsten"
+                "ingredient": "#c:wires/magnetized_tungsten"
             },
             {
                 "count": 32,
-                "ingredient": "#c:fine_wires/magnetized_tungsten"
+                "ingredient": "#c:wires/magnetized_tungsten"
             }
         ],
         "name": "ass.Universestorage",
@@ -236,7 +236,7 @@ ServerEvents.recipes(e => {
             },
             {
                 "count": 64,
-                "ingredient": "#c:fine_wires/magnetized_tungsten"
+                "ingredient": "#c:wires/magnetized_tungsten"
             }
         ],
         "name": "ass.Quantumstorage",
@@ -264,7 +264,7 @@ ServerEvents.recipes(e => {
             },
             {
                 "count": 8,
-                "ingredient": "#c:fine_wires/lead"
+                "ingredient": "#c:wires/lead"
             }
         ],
         "name": "ass.2spatial",
@@ -292,7 +292,7 @@ ServerEvents.recipes(e => {
             },
             {
                 "count": 8,
-                "ingredient": "#c:fine_wires/lead"
+                "ingredient": "#c:wires/lead"
             },
             {
                 "ingredient": "#hbm:ingots/any_resistant_alloy"
@@ -323,7 +323,7 @@ ServerEvents.recipes(e => {
             },
             {
                 "count": 8,
-                "ingredient": "#c:fine_wires/lead"
+                "ingredient": "#c:wires/lead"
             },
             {
                 "count": 2,
@@ -357,7 +357,7 @@ ServerEvents.recipes(e => {
             },
             {
                 "count": 64,
-                "ingredient": "#c:fine_wires/gold"
+                "ingredient": "#c:wires/gold"
             }
         ],
         "name": "ass.1024kstorage",
@@ -386,11 +386,11 @@ ServerEvents.recipes(e => {
             },
             {
                 "count": 64,
-                "ingredient": "#c:fine_wires/magnetized_tungsten"
+                "ingredient": "#c:wires/magnetized_tungsten"
             },
             {
                 "count": 8,
-                "ingredient": "#c:fine_wires/magnetized_tungsten"
+                "ingredient": "#c:wires/magnetized_tungsten"
             }
         ],
         "name": "ass.4096kstorage",
@@ -420,11 +420,11 @@ ServerEvents.recipes(e => {
             },
             {
                 "count": 64,
-                "ingredient": "#c:fine_wires/magnetized_tungsten"
+                "ingredient": "#c:wires/magnetized_tungsten"
             },
             {
                 "count": 16,
-                "ingredient": "#c:fine_wires/magnetized_tungsten"
+                "ingredient": "#c:wires/magnetized_tungsten"
             }
         ],
         "name": "ass.16384kstorage",

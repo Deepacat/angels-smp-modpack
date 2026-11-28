@@ -19,7 +19,7 @@ ServerEvents.recipes(e => {
         "solder": [
             {
                 "count": 8,
-                "ingredient": "#c:fine_wires/lead"
+                "ingredient": "#c:wires/lead"
             }
         ],
         "order": 590
@@ -45,7 +45,7 @@ ServerEvents.recipes(e => {
         "solder": [
             {
                 "count": 8,
-                "ingredient": "#c:fine_wires/lead"
+                "ingredient": "#c:wires/lead"
             }
         ],
         "order": 591
@@ -71,7 +71,7 @@ ServerEvents.recipes(e => {
         "solder": [
             {
                 "count": 8,
-                "ingredient": "#c:fine_wires/lead"
+                "ingredient": "#c:wires/lead"
             }
         ],
         "order": 592
