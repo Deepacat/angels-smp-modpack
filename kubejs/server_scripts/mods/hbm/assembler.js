@@ -26,7 +26,7 @@ ServerEvents.recipes(e => {
             "ae2:cell_component_1k"
         ],
         "power": 100
-    }).id("kubejs:mods/ae2/ass_1kstorage")
+    }).id("kubejs:mods/hbm/assembler/1kstorage")
 
     e.remove({ output: "ae2:cell_component_4k" })
     e.custom({
@@ -56,7 +56,7 @@ ServerEvents.recipes(e => {
             "ae2:cell_component_4k"
         ],
         "power": 100
-    }).id("kubejs:mods/ae2/ass_4kstorage")
+    }).id("kubejs:mods/hbm/assembler/4kstorage")
 
     e.remove({ output: "ae2:cell_component_16k" })
     e.custom({
@@ -85,7 +85,7 @@ ServerEvents.recipes(e => {
             "ae2:cell_component_16k"
         ],
         "power": 100
-    }).id("kubejs:mods/ae2/ass_16kstorage")
+    }).id("kubejs:mods/hbm/assembler/16kstorage")
 
     e.remove({ output: "ae2:cell_component_64k" })
     e.custom({
@@ -115,7 +115,7 @@ ServerEvents.recipes(e => {
             "ae2:cell_component_64k"
         ],
         "power": 100
-    }).id("kubejs:mods/ae2/ass_64kstorage")
+    }).id("kubejs:mods/hbm/assembler/64kstorage")
 
     e.remove({ output: "ae2:cell_component_256k" })
     e.custom({
@@ -144,8 +144,9 @@ ServerEvents.recipes(e => {
             "ae2:cell_component_256k"
         ],
         "power": 100
-    }).id("kubejs:mods/ae2/ass_256kstorage")
+    }).id("kubejs:mods/hbm/assembler/256kstorage")
 
+    e.remove({ output: "ae2:singularity" })
     e.custom({
         "type": "hbm:assembly_machine",
         "duration": 200,
@@ -179,7 +180,7 @@ ServerEvents.recipes(e => {
             "ae2:singularity"
         ],
         "power": 100
-    }).id("kubejs:mods/ae2/ass_Singularitystorage")
+    }).id("kubejs:mods/hbm/assembler/singularity")
 
     e.custom({
         "type": "hbm:assembly_machine",
@@ -214,7 +215,7 @@ ServerEvents.recipes(e => {
             "ae2:creative_storage_cell"
         ],
         "power": 100
-    }).id("kubejs:mods/ae2/ass_Universestorage")
+    }).id("kubejs:mods/hbm/assembler/universestorage")
 
     e.custom({
         "type": "hbm:assembly_machine",
@@ -245,7 +246,7 @@ ServerEvents.recipes(e => {
             "ae2:quantum_entangled_singularity"
         ],
         "power": 100
-    }).id("kubejs:mods/ae2/ass_Quantumstorage")
+    }).id("kubejs:mods/hbm/assembler/Quantumstorage")
 
     e.remove({ output: "ae2:spatial_cell_component_2" })
     e.custom({
@@ -273,7 +274,7 @@ ServerEvents.recipes(e => {
             "ae2:spatial_cell_component_2"
         ],
         "power": 100
-    }).id("kubejs:mods/ae2/ass_2spatial")
+    }).id("kubejs:mods/hbm/assembler/2spatial")
 
     e.remove({ output: "ae2:spatial_cell_component_16" })
     e.custom({
@@ -304,7 +305,7 @@ ServerEvents.recipes(e => {
             "ae2:spatial_cell_component_16"
         ],
         "power": 100
-    }).id("kubejs:mods/ae2/ass_16spatial")
+    }).id("kubejs:mods/hbm/assembler/16spatial")
 
     e.remove({ output: "ae2:spatial_cell_component_128" })
     e.custom({
@@ -336,7 +337,7 @@ ServerEvents.recipes(e => {
             "ae2:spatial_cell_component_128"
         ],
         "power": 100
-    }).id("kubejs:mods/ae2/ass_128spatial")
+    }).id("kubejs:mods/hbm/assembler/128spatial")
 
     e.remove({ output: "ae2:cell_component_256k" })
     e.custom({
@@ -366,7 +367,7 @@ ServerEvents.recipes(e => {
             "ae2:cell_component_256k"
         ],
         "power": 100
-    }).id("kubejs:mods/ae2/ass_1024kstorage")
+    }).id("kubejs:mods/hbm/assembler/1024kstorage")
 
     e.remove({ output: "ae2:cell_component_256k" })
     e.custom({
@@ -399,7 +400,7 @@ ServerEvents.recipes(e => {
             "ae2:cell_component_256k"
         ],
         "power": 100
-    }).id("kubejs:mods/ae2/ass_4096kstorage")
+    }).id("kubejs:mods/hbm/assembler/4096kstorage")
 
     e.remove({ output: "ae2:cell_component_256k" })
     e.custom({
@@ -433,5 +434,5 @@ ServerEvents.recipes(e => {
             "ae2:cell_component_256k"
         ],
         "power": 100
-    }).id("kubejs:mods/ae2/ass_16384kstorage")
+    }).id("kubejs:mods/hbm/assembler/16384kstorage")
 })
