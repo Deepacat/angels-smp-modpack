@@ -60,7 +60,7 @@
 	# Range: 0.0 ~ 100.0
 	shieldCost = 1.0
 	#Allows champion mobs to spawn.
-	allowChampionMobs = true
+	allowChampionMobs = false
 	#Setting this to true will make you get the recipe book for salis mundus without having to sleep first.
 	noSleep = false
 	#How many chunks around itself a taint origin can eat flux from.
@@ -94,7 +94,7 @@
 	#Chance from 0 to 100 that a crimson ranger patrol spawns near a random overworld player at each daytime attempt, about every 10 minutes from day 5 on. 0 disables patrols.
 	# Default: 10.0
 	# Range: 0.0 ~ 100.0
-	crimsonPatrolChance = 10.0
+	crimsonPatrolChance = 100.0
 	#Allows hungry nodes to destroy edible blocks.
 	hungryNodeEatsBlocks = true
 	#Allows hungry nodes to pull in and consume entities, including dropped items.
@@ -103,6 +103,12 @@
 	hungryNodePullsPlayers = true
 	#Allows hungry nodes to damage and consume players that reach the maw. Creative and spectator players are excluded. Does not control player pulling.
 	hungryNodeDamagesPlayers = true
+	#Generate Magical Forest biomes. Takes effect when world data is loaded; existing chunks are unchanged.
+	generateMagicalForest = true
+	#Generate Magical Forest Caves biomes. Takes effect when world data is loaded; existing chunks are unchanged.
+	generateMagicalForestCaves = true
+	#Generate natural Tainted Lands biomes. Does not disable taint spread. Takes effect when world data is loaded; existing chunks are unchanged.
+	generateTaintedLands = true
 
 	[world.nodes]
 		#Chance (%) of a wild node placement attempt per Overworld chunk. Default: ~2.7778% (1 in 36 chunks). 0 disables wild node generation.
@@ -170,3 +176,7 @@
 	# Default: 4
 	# Range: 1 ~ 1024
 	essentiaCapacity = 4
+
+[warding]
+	#Allows the Warding focus to protect blocks with block entities, such as machines and containers. Warding does not replace their block state or block entity.
+	allowBlockEntities = true

@@ -20,6 +20,10 @@
 	# Range: 16 ~ 4096
 	maxDelayedPerLevel = 256
 
+[labyrinth]
+	#Allow entry to and generation of new labyrinths. Existing occupants can still leave.
+	enabled = true
+
 	[labyrinth.generation]
 		#Multiplier on the maze size rolled from the labyrinth definition. The result is clamped to 9..41 cells and kept odd.
 		# Default: 1.0
@@ -246,4 +250,4 @@
 
 [cultists]
 	#Whether cultist fireballs set blocks on fire. Disabling this still allows them to damage and ignite living targets.
-	fireballsIgniteBlocks = true
+	fireballsIgniteBlocks = false

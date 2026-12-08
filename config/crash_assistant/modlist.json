@@ -13,21 +13,21 @@
     "curseForgeHash": 2856970585,
     "modrinthHash": "8033176da762df7e9455f6c8584b20b7461c707f"
   },
-  "AdvancedCoreInfo-neoforge-1.21.1-1.5.0.jar": {
-    "jarName": "AdvancedCoreInfo-neoforge-1.21.1-1.5.0.jar",
+  "AdvancedCoreInfo-neoforge-1.21.1-1.6.0.jar": {
+    "jarName": "AdvancedCoreInfo-neoforge-1.21.1-1.6.0.jar",
     "modId": "aci",
     "name": "AdvancedCoreInfo",
-    "version": "1.5.0",
-    "curseForgeHash": 3993307702,
-    "modrinthHash": "81974fbd6bb03193be8310b31b6879d0fe4169e4"
+    "version": "1.6.0",
+    "curseForgeHash": 408709542,
+    "modrinthHash": "cef33f3d62e5c8a7b0522b3f5ed0b93164c3f905"
   },
-  "AdvancedLootInfo-neoforge-1.21.1-2.5.0.jar": {
-    "jarName": "AdvancedLootInfo-neoforge-1.21.1-2.5.0.jar",
+  "AdvancedLootInfo-neoforge-1.21.1-2.6.0.jar": {
+    "jarName": "AdvancedLootInfo-neoforge-1.21.1-2.6.0.jar",
     "modId": "ali",
     "name": "AdvancedLootInfo",
-    "version": "2.5.0",
-    "curseForgeHash": 1296867095,
-    "modrinthHash": "d640286f05ff6417af467ba25e92f7f879cd888d"
+    "version": "2.6.0",
+    "curseForgeHash": 1990543873,
+    "modrinthHash": "d378bfb3264970841ae1691fea81724773a38954"
   },
   "ae2ct-1.21.1-1.1.1.jar": {
     "jarName": "ae2ct-1.21.1-1.1.1.jar",
@@ -85,13 +85,13 @@
     "curseForgeHash": 4040730689,
     "modrinthHash": "1201c14362f2bad7062d315f8a9b26afbabd2c9c"
   },
-  "amendments-1.21-2.2.7-neoforge.jar": {
-    "jarName": "amendments-1.21-2.2.7-neoforge.jar",
+  "amendments-1.21-2.3.5-neoforge.jar": {
+    "jarName": "amendments-1.21-2.3.5-neoforge.jar",
     "modId": "amendments",
     "name": "Amendments",
-    "version": "1.21-2.2.7",
-    "curseForgeHash": 3401764678,
-    "modrinthHash": "f8db6e9b5610fab90a7c545c374feb9140fc7832"
+    "version": "1.21-2.3.5",
+    "curseForgeHash": 766084350,
+    "modrinthHash": "977395998184616a90789bbdf2e5b5ab8c2e0b51"
   },
   "ApothicAttributes-1.21.1-2.11.0.jar": {
     "jarName": "ApothicAttributes-1.21.1-2.11.0.jar",
@@ -133,21 +133,21 @@
     "curseForgeHash": 360998666,
     "modrinthHash": "22a6afd4fbe76354acc9c1ba076c89a94d120d94"
   },
-  "ars_elemental-1.21.1-0.7.11.0.jar": {
-    "jarName": "ars_elemental-1.21.1-0.7.11.0.jar",
+  "ars_elemental-1.21.1-0.7.12.1.jar": {
+    "jarName": "ars_elemental-1.21.1-0.7.12.1.jar",
     "modId": "ars_elemental",
     "name": "Ars Elemental",
-    "version": "0.7.11.0",
-    "curseForgeHash": 3000271817,
-    "modrinthHash": "ab302ab766d961af1f941ccf764be1626d40982c"
+    "version": "0.7.12.1",
+    "curseForgeHash": 623628209,
+    "modrinthHash": "adfe386f02b4e09fa495e60f5f96374d9fdef2e0"
   },
-  "ars_nouveau-1.21.1-5.13.5.jar": {
-    "jarName": "ars_nouveau-1.21.1-5.13.5.jar",
+  "ars_nouveau-1.21.1-5.14.0.jar": {
+    "jarName": "ars_nouveau-1.21.1-5.14.0.jar",
     "modId": "ars_nouveau",
     "name": "Ars Nouveau",
-    "version": "5.13.5",
-    "curseForgeHash": 3452697538,
-    "modrinthHash": "cdc946c63e1eb676f0e29e4640335c0ce68d7de3"
+    "version": "5.14.0",
+    "curseForgeHash": 3830532439,
+    "modrinthHash": "34172009aa3bdef9449e863c4223fdbe947a891d"
   },
   "ars_polymorphia-1.0.4.jar": {
     "jarName": "ars_polymorphia-1.0.4.jar",
@@ -165,13 +165,13 @@
     "curseForgeHash": 2297049137,
     "modrinthHash": "257bd7fc7feba6805eeda64349675942023fbe74"
   },
-  "AsyncParticles-21.1.4.13-1.21.1.jar": {
-    "jarName": "AsyncParticles-21.1.4.13-1.21.1.jar",
+  "AsyncParticles-21.1.4.14-1.21.1.jar": {
+    "jarName": "AsyncParticles-21.1.4.14-1.21.1.jar",
     "modId": "asyncparticles",
     "name": "AsyncParticles",
-    "version": "21.1.4.13",
-    "curseForgeHash": 2862549342,
-    "modrinthHash": "28f966b24b5925793d80c5356a80c34987571a71"
+    "version": "21.1.4.14",
+    "curseForgeHash": 4105449212,
+    "modrinthHash": "6000df535465f3fbf3242c84229ab16968164d03"
   },
   "athena-neoforge-1.21.1-4.0.6.jar": {
     "jarName": "athena-neoforge-1.21.1-4.0.6.jar",
@@ -189,21 +189,21 @@
     "curseForgeHash": 979895498,
     "modrinthHash": "7aae849f6d2a6cb1368227407ea5deb552e100ba"
   },
-  "balm-neoforge-1.21.1-21.0.67.jar": {
-    "jarName": "balm-neoforge-1.21.1-21.0.67.jar",
+  "balm-neoforge-1.21.1-21.0.68.jar": {
+    "jarName": "balm-neoforge-1.21.1-21.0.68.jar",
     "modId": "balm",
     "name": "Balm",
-    "version": "21.0.67",
-    "curseForgeHash": 3155297782,
-    "modrinthHash": "68c95ca8a6a87d26199d43ff6978bc94949329e3"
+    "version": "21.0.68",
+    "curseForgeHash": 2915932843,
+    "modrinthHash": "be8a1146d9d551edb115096c3045711360775fb0"
   },
-  "bclib-21.0.29.jar": {
-    "jarName": "bclib-21.0.29.jar",
+  "bclib-21.0.32.jar": {
+    "jarName": "bclib-21.0.32.jar",
     "modId": "bclib",
     "name": "BCLib",
-    "version": "21.0.29",
-    "curseForgeHash": 3543657820,
-    "modrinthHash": "85eeb8379ab6c52384c55e229892a243317cd032"
+    "version": "21.0.32",
+    "curseForgeHash": 405975129,
+    "modrinthHash": "8c7c9c7489ae915152ab21c0cee609b5e5cc4fb4"
   },
   "beams-1.0.0.jar": {
     "jarName": "beams-1.0.0.jar",
@@ -237,13 +237,13 @@
     "curseForgeHash": 77274129,
     "modrinthHash": "bacbc8c86671663e9998b141c5732250c1f4d4fb"
   },
-  "BetterEnd-21.0.39.jar": {
-    "jarName": "BetterEnd-21.0.39.jar",
+  "BetterEnd-21.0.42.jar": {
+    "jarName": "BetterEnd-21.0.42.jar",
     "modId": "betterend",
     "name": "Better End",
-    "version": "21.0.39",
-    "curseForgeHash": 1866273892,
-    "modrinthHash": "be8e2a2177db15fc83c96acd7d2be2eb1c62614c"
+    "version": "21.0.42",
+    "curseForgeHash": 1915219441,
+    "modrinthHash": "c20b9a3a26dcd1023a286597e370be9e02238d0c"
   },
   "biolith-neoforge-3.0.14.jar": {
     "jarName": "biolith-neoforge-3.0.14.jar",
@@ -261,13 +261,13 @@
     "curseForgeHash": 1361897898,
     "modrinthHash": "e1b5e40b4d5ab46505db85639791c73f7c17c40c"
   },
-  "blueprint-1.21.1-8.2.0.jar": {
-    "jarName": "blueprint-1.21.1-8.2.0.jar",
+  "blueprint-1.21.1-8.2.1.jar": {
+    "jarName": "blueprint-1.21.1-8.2.1.jar",
     "modId": "blueprint",
     "name": "Blueprint",
-    "version": "8.2.0",
-    "curseForgeHash": 3988167639,
-    "modrinthHash": "b947d5faef872a3f4c856a814c994d70f2065666"
+    "version": "8.2.1",
+    "curseForgeHash": 1361779217,
+    "modrinthHash": "ed8f5dfe26795e0f59f8c9156ca19feb9c7ef370"
   },
   "bookshelf-neoforge-1.21.1-21.1.81.jar": {
     "jarName": "bookshelf-neoforge-1.21.1-21.1.81.jar",
@@ -301,13 +301,13 @@
     "curseForgeHash": 2141538795,
     "modrinthHash": "2ceb0d9284525b6cb2a214c88cf6511cab91f601"
   },
-  "cc-tweaked-1.21.1-forge-1.121.0.jar": {
-    "jarName": "cc-tweaked-1.21.1-forge-1.121.0.jar",
+  "cc-tweaked-1.21.1-forge-1.122.0.jar": {
+    "jarName": "cc-tweaked-1.21.1-forge-1.122.0.jar",
     "modId": "computercraft",
     "name": "CC: Tweaked",
-    "version": "1.121.0",
-    "curseForgeHash": 2880006119,
-    "modrinthHash": "946c83390aadfe0d8077198fcf22804cee206637"
+    "version": "1.122.0",
+    "curseForgeHash": 209795713,
+    "modrinthHash": "19fcf36b45d5927c8e5785bbf08c8a58fac4ee6a"
   },
   "cccbridge-mc1.21.1-v1.7.3-neoforge.jar": {
     "jarName": "cccbridge-mc1.21.1-v1.7.3-neoforge.jar",
@@ -365,13 +365,13 @@
     "curseForgeHash": 3694416048,
     "modrinthHash": "ae644104c83cdce103f536fb42d500c282cf1b35"
   },
-  "clutternomore-neoforge-3.1.3-1.21.1.jar": {
-    "jarName": "clutternomore-neoforge-3.1.3-1.21.1.jar",
+  "clutternomore-neoforge-3.1.4-1.21.1.jar": {
+    "jarName": "clutternomore-neoforge-3.1.4-1.21.1.jar",
     "modId": "clutternomore",
     "name": "Clutter No More",
-    "version": "3.1.3+1.21.1",
-    "curseForgeHash": 1835477084,
-    "modrinthHash": "d90fae2f439dac6afb3c9f5113608b2a66c5c826"
+    "version": "3.1.4+1.21.1",
+    "curseForgeHash": 3177459490,
+    "modrinthHash": "ca60326e09e15eedbe33308b77e5a0e092660e14"
   },
   "codxlib-1.6.1-neoforge+1.21.1.jar": {
     "jarName": "codxlib-1.6.1-neoforge+1.21.1.jar",
@@ -413,21 +413,21 @@
     "curseForgeHash": 396013338,
     "modrinthHash": "b4900c9a46123e2c7d6bfd653abbced92aab560b"
   },
-  "constructionwand-kots-1.21.1-2.16.13.jar": {
-    "jarName": "constructionwand-kots-1.21.1-2.16.13.jar",
+  "constructionwand-kots-1.21.1-2.16.14.jar": {
+    "jarName": "constructionwand-kots-1.21.1-2.16.14.jar",
     "modId": "constructionwand",
     "name": "Construction Wand KOTS",
-    "version": "2.16.13",
-    "curseForgeHash": 2416839535,
-    "modrinthHash": "2f92561a985e1a81da2e4a7a685efb62739d0d4f"
+    "version": "2.16.14",
+    "curseForgeHash": 1029415582,
+    "modrinthHash": "93222441f35d2381908f8b1ad043e2665b00e4b3"
   },
-  "Controlling-neoforge-1.21.1-19.0.5.jar": {
-    "jarName": "Controlling-neoforge-1.21.1-19.0.5.jar",
+  "Controlling-neoforge-1.21.1-19.0.7.jar": {
+    "jarName": "Controlling-neoforge-1.21.1-19.0.7.jar",
     "modId": "controlling",
     "name": "Controlling",
-    "version": "19.0.5",
-    "curseForgeHash": 1306717928,
-    "modrinthHash": "8a34424fc1428778be2fdbfa4da67b21b70bcbfe"
+    "version": "19.0.7",
+    "curseForgeHash": 2625942332,
+    "modrinthHash": "64b06920d5af018ae39f95fb32543e25f620e093"
   },
   "copycats-3.0.11-mc.1.21.1-neoforge.jar": {
     "jarName": "copycats-3.0.11-mc.1.21.1-neoforge.jar",
@@ -493,6 +493,14 @@
     "curseForgeHash": 3918677697,
     "modrinthHash": "48be078caf6be2b3e43787418625618dc39b7ae1"
   },
+  "create_connected-1.3.4-mc1.21.1.jar": {
+    "jarName": "create_connected-1.3.4-mc1.21.1.jar",
+    "modId": "create_connected",
+    "name": "Create: Connected",
+    "version": "1.3.4-mc1.21.1",
+    "curseForgeHash": 1493059176,
+    "modrinthHash": "62d5040bc2411dda50b09187d721388255b285a1"
+  },
   "CreateDragonsPlus-1.11.9.jar": {
     "jarName": "CreateDragonsPlus-1.11.9.jar",
     "modId": "create_dragons_plus",
@@ -557,13 +565,13 @@
     "curseForgeHash": 2047087707,
     "modrinthHash": "6c2d786a161f49470dad92b2edaefdac38a1e79b"
   },
-  "curios-neoforge-9.5.1+1.21.1.jar": {
-    "jarName": "curios-neoforge-9.5.1+1.21.1.jar",
+  "curios-neoforge-9.6.1-1.21.1.jar": {
+    "jarName": "curios-neoforge-9.6.1-1.21.1.jar",
     "modId": "curios",
     "name": "Curios API",
-    "version": "9.5.1+1.21.1",
-    "curseForgeHash": 933317947,
-    "modrinthHash": "418fcd42e3a7844c9bdc71c9b6401fdb3894e0c4"
+    "version": "9.6.1+1.21.1",
+    "curseForgeHash": 1656158227,
+    "modrinthHash": "0655348ff267e114dff016332ea7ed4527b43284"
   },
   "cyanide-neoforge-1.21.1-5.0.0.jar": {
     "jarName": "cyanide-neoforge-1.21.1-5.0.0.jar",
@@ -645,13 +653,13 @@
     "curseForgeHash": 2386658472,
     "modrinthHash": "376c02e44dfcb44b79a494b1dba87b2ffb24277f"
   },
-  "embersquesting-neoforge-1.21.1-1.9.0.jar": {
-    "jarName": "embersquesting-neoforge-1.21.1-1.9.0.jar",
+  "embersquesting-neoforge-1.21.1-1.11.0.jar": {
+    "jarName": "embersquesting-neoforge-1.21.1-1.11.0.jar",
     "modId": "embersquesting",
     "name": "Ember\u0027s Questing",
-    "version": "1.9.0",
-    "curseForgeHash": 3870991832,
-    "modrinthHash": "e94967b430eb4c4bae1e0d3424cc88199f76b246"
+    "version": "1.11.0",
+    "curseForgeHash": 3439423455,
+    "modrinthHash": "8c35d968595af9ce576c52949ff41905d8a0c996"
   },
   "emberstextapi-neoforge-1.21.1-3.0.5.jar": {
     "jarName": "emberstextapi-neoforge-1.21.1-3.0.5.jar",
@@ -693,13 +701,13 @@
     "curseForgeHash": 3120469383,
     "modrinthHash": "a0fac8d8c17029aa2476cf5beca5770ecc8cec7b"
   },
-  "ender_trigon_unofficial-1.0.0-1.21.1.jar": {
-    "jarName": "ender_trigon_unofficial-1.0.0-1.21.1.jar",
+  "ender_trigon_unofficial-1.21.1-neoforge-1.0.4.jar": {
+    "jarName": "ender_trigon_unofficial-1.21.1-neoforge-1.0.4.jar",
     "modId": "ender_trigon_unofficial",
     "name": "Ender Trigon Unofficial",
-    "version": "1.0.0-1.21.1",
-    "curseForgeHash": 1171080567,
-    "modrinthHash": "505177c05a0ec3fb971d5ac89080990e07583ec9"
+    "version": "1.0.4",
+    "curseForgeHash": 2601765807,
+    "modrinthHash": "1f90c82c5dd3ed9a2867071c08b14bd974e57520"
   },
   "endrem-neoforge-1.21.1-6.3.0.jar": {
     "jarName": "endrem-neoforge-1.21.1-6.3.0.jar",
@@ -757,13 +765,13 @@
     "curseForgeHash": 1071040121,
     "modrinthHash": "b41a1c79e87dcd0b2fcf8cbf79f52403c78637cd"
   },
-  "estrogen-6.0.12+1.21.1-neoforge.jar": {
-    "jarName": "estrogen-6.0.12+1.21.1-neoforge.jar",
+  "estrogen-6.0.13-1.21.1-neoforge.jar": {
+    "jarName": "estrogen-6.0.13-1.21.1-neoforge.jar",
     "modId": "estrogen",
     "name": "Estrogen",
-    "version": "6.0.12+1.21.1",
-    "curseForgeHash": 251805209,
-    "modrinthHash": "2715e85625bdabf45515ff3ed21b675dd8ccd7a8"
+    "version": "6.0.13+1.21.1",
+    "curseForgeHash": 1568084949,
+    "modrinthHash": "056616f0d75cdc02dea76ef8e309aa509d4dc2b9"
   },
   "etcetera-neoforge-1.21.1-2.3.0.jar": {
     "jarName": "etcetera-neoforge-1.21.1-2.3.0.jar",
@@ -781,13 +789,13 @@
     "curseForgeHash": 788402612,
     "modrinthHash": "50d33588e3b346d9f8898993d115c05ea45037ec"
   },
-  "ExtendedAE-1.21-2.2.43-neoforge.jar": {
-    "jarName": "ExtendedAE-1.21-2.2.43-neoforge.jar",
+  "ExtendedAE-1.21-2.2.44-neoforge.jar": {
+    "jarName": "ExtendedAE-1.21-2.2.44-neoforge.jar",
     "modId": "extendedae",
     "name": "ExtendedAE",
-    "version": "1.21-2.2.43-neoforge",
-    "curseForgeHash": 3179229194,
-    "modrinthHash": "fa23f057d44cd66c49271f7f0e503e5c9dd5bf14"
+    "version": "1.21-2.2.44-neoforge",
+    "curseForgeHash": 3090057838,
+    "modrinthHash": "485283ea4dfa3b202f2ebd753df01a0f844799a3"
   },
   "ExtraLib-3.3.1-1.21.1-NeoForge.jar": {
     "jarName": "ExtraLib-3.3.1-1.21.1-NeoForge.jar",
@@ -821,13 +829,13 @@
     "curseForgeHash": 2084597943,
     "modrinthHash": "bdc9738d9ea84276569bbd6f7ae7f06143755194"
   },
-  "fancytoasts-1.5.1-neoforge-1.21.1.jar": {
-    "jarName": "fancytoasts-1.5.1-neoforge-1.21.1.jar",
+  "fancytoasts-1.6.0-neoforge-1.21.1.jar": {
+    "jarName": "fancytoasts-1.6.0-neoforge-1.21.1.jar",
     "modId": "fancytoasts",
     "name": "FancyToasts",
-    "version": "1.5.1",
-    "curseForgeHash": 1112680045,
-    "modrinthHash": "ea6d91fa5bc3398cf73fb4e2d614eff8ad40a83e"
+    "version": "1.6.0",
+    "curseForgeHash": 1145650174,
+    "modrinthHash": "b7696e990f2cc3ef5ea7a7cc585050f3c8355bab"
   },
   "FarmersDelight-1.21.1-1.3.4.jar": {
     "jarName": "FarmersDelight-1.21.1-1.3.4.jar",
@@ -893,21 +901,21 @@
     "curseForgeHash": 3012141662,
     "modrinthHash": "c86c425c1834ef89ff18adda99367865476ecadb"
   },
-  "flerovium-neoforge-1.21.1-1.2.0-all.jar": {
-    "jarName": "flerovium-neoforge-1.21.1-1.2.0-all.jar",
+  "flerovium-neoforge-1.21.1-1.2.1-all.jar": {
+    "jarName": "flerovium-neoforge-1.21.1-1.2.1-all.jar",
     "modId": "flerovium",
     "name": "Flerovium",
-    "version": "1.2.0",
-    "curseForgeHash": 3320449505,
-    "modrinthHash": "09917774048af0ebf7f4d2293f281bfcd3df2fdb"
+    "version": "1.2.1",
+    "curseForgeHash": 1381786319,
+    "modrinthHash": "d2b939556fec04a6da6e517a5e857e6dabe9e364"
   },
-  "friendsandfoes-neoforge-5.0.5-mc1.21.1.jar": {
-    "jarName": "friendsandfoes-neoforge-5.0.5-mc1.21.1.jar",
+  "friendsandfoes-neoforge-5.0.6-mc1.21.1.jar": {
+    "jarName": "friendsandfoes-neoforge-5.0.6-mc1.21.1.jar",
     "modId": "friendsandfoes",
     "name": "Friends\u0026Foes",
-    "version": "5.0.5",
-    "curseForgeHash": 3539960210,
-    "modrinthHash": "f82a19b725c2751576aa2d5fe9086eab6aab4ff7"
+    "version": "5.0.6",
+    "curseForgeHash": 2297619853,
+    "modrinthHash": "212942f365f56d67eca71a8135535e6fffa1c4c6"
   },
   "ftb-chunks-neoforge-2101.1.24.jar": {
     "jarName": "ftb-chunks-neoforge-2101.1.24.jar",
@@ -925,13 +933,13 @@
     "curseForgeHash": 397785702,
     "modrinthHash": "fa7b3d1b06c0285dcbe8e53a27d44cd7f8d15726"
   },
-  "ftb-filter-system-neoforge-21.1.4.jar": {
-    "jarName": "ftb-filter-system-neoforge-21.1.4.jar",
+  "ftb-filter-system-neoforge-21.1.5.jar": {
+    "jarName": "ftb-filter-system-neoforge-21.1.5.jar",
     "modId": "ftbfiltersystem",
     "name": "FTB Filter System",
-    "version": "21.1.4",
-    "curseForgeHash": 1958225968,
-    "modrinthHash": "a48e54edeacc59aaba29a1b627799c052112ee0b"
+    "version": "21.1.5",
+    "curseForgeHash": 1585808895,
+    "modrinthHash": "77181915b5850f6e6685f4a3145b0dce84e01f73"
   },
   "ftb-library-neoforge-2101.1.40.jar": {
     "jarName": "ftb-library-neoforge-2101.1.40.jar",
@@ -973,13 +981,13 @@
     "curseForgeHash": 186189122,
     "modrinthHash": "136744611c73fd8a9cbb3827fdb76b0f854a4393"
   },
-  "fusion-1.3.16-neoforge-mc1.21.1.jar": {
-    "jarName": "fusion-1.3.16-neoforge-mc1.21.1.jar",
+  "fusion-1.3.17-neoforge-mc1.21.1.jar": {
+    "jarName": "fusion-1.3.17-neoforge-mc1.21.1.jar",
     "modId": "fusion",
     "name": "Fusion",
-    "version": "1.3.16",
-    "curseForgeHash": 1385959600,
-    "modrinthHash": "c3cd7c2718583aa5a12e8502c6b92e050bad0c19"
+    "version": "1.3.17",
+    "curseForgeHash": 556368235,
+    "modrinthHash": "bb9e84e5ba3effadc7f58ae7480ef1cf7f6d0ff8"
   },
   "fzzy_config-0.7.7+fix1+1.21+neoforge.jar": {
     "jarName": "fzzy_config-0.7.7+fix1+1.21+neoforge.jar",
@@ -989,21 +997,21 @@
     "curseForgeHash": 1627734576,
     "modrinthHash": "aa04a2ddbce2f50b21d667d2f3e589f9e043e472"
   },
-  "geckolib-neoforge-1.21.1-4.9.3.jar": {
-    "jarName": "geckolib-neoforge-1.21.1-4.9.3.jar",
+  "geckolib-neoforge-1.21.1-4.9.6.jar": {
+    "jarName": "geckolib-neoforge-1.21.1-4.9.6.jar",
     "modId": "geckolib",
     "name": "GeckoLib 4",
-    "version": "4.9.3",
-    "curseForgeHash": 3402830604,
-    "modrinthHash": "5cfe835472a5c5457ae9ac192d9d7b317454d5ac"
+    "version": "4.9.6",
+    "curseForgeHash": 2118373255,
+    "modrinthHash": "56a92ca535021e7ebcc55c51617500d708416ca0"
   },
-  "gemrender-0.1.22.jar": {
-    "jarName": "gemrender-0.1.22.jar",
+  "gemrender-0.1.25.jar": {
+    "jarName": "gemrender-0.1.25.jar",
     "modId": "gemrender",
     "name": "GemRender",
-    "version": "0.1.22",
-    "curseForgeHash": 1085390844,
-    "modrinthHash": "2f3b4b4f38e65c611e60c305597fff0a39477b97"
+    "version": "0.1.25",
+    "curseForgeHash": 2236595245,
+    "modrinthHash": "05dd309f7744224e6cb36435fcdfc697985e149a"
   },
   "Glodium-1.21-2.2-neoforge.jar": {
     "jarName": "Glodium-1.21-2.2-neoforge.jar",
@@ -1029,13 +1037,13 @@
     "curseForgeHash": 3558536222,
     "modrinthHash": "607dbe55a0aaca21e6632abdf487845a228a4f48"
   },
-  "golemcore-neoforge-1.0.6-1.21.1.jar": {
-    "jarName": "golemcore-neoforge-1.0.6-1.21.1.jar",
+  "golemcore-neoforge-1.0.7-1.21.1.jar": {
+    "jarName": "golemcore-neoforge-1.0.7-1.21.1.jar",
     "modId": "golemcore",
     "name": "Golem Core",
-    "version": "1.0.6",
-    "curseForgeHash": 1920096680,
-    "modrinthHash": "bd2e0a5e47383086f9cd9d660e7fbdd295c5b99e"
+    "version": "1.0.7",
+    "curseForgeHash": 2680968755,
+    "modrinthHash": "5dd62fb71a5a211d0220ecc49bf1b70a9b6b62d3"
   },
   "Guard Ribbits-1.21.1-neoforge-2.0.0.jar": {
     "jarName": "Guard Ribbits-1.21.1-neoforge-2.0.0.jar",
@@ -1045,13 +1053,13 @@
     "curseForgeHash": 1315614511,
     "modrinthHash": "6d9cf3177e8d7a5b5dae38ec48646f20c7fdfec5"
   },
-  "guardvillagers-2.4.12-1.21.1.jar": {
-    "jarName": "guardvillagers-2.4.12-1.21.1.jar",
+  "guardvillagers-2.4.13-1.21.1.jar": {
+    "jarName": "guardvillagers-2.4.13-1.21.1.jar",
     "modId": "guardvillagers",
     "name": "Guard Villagers",
-    "version": "2.4.12",
-    "curseForgeHash": 2748989627,
-    "modrinthHash": "a817f2263e93aad5bdbe65eeafd2f27489b47ccf"
+    "version": "2.4.13",
+    "curseForgeHash": 3877056934,
+    "modrinthHash": "62ed676c45f5a00eb872b0109229f66c16f4d9af"
   },
   "guideme-21.1.22.jar": {
     "jarName": "guideme-21.1.22.jar",
@@ -1061,21 +1069,21 @@
     "curseForgeHash": 2376280162,
     "modrinthHash": "eb2f531c91566a0f119b4b3a3acd927b48b6b27e"
   },
-  "hapi-neoforge-1.21.1-1.1.3.jar": {
-    "jarName": "hapi-neoforge-1.21.1-1.1.3.jar",
+  "hapi-neoforge-1.21.1-1.2.1.jar": {
+    "jarName": "hapi-neoforge-1.21.1-1.2.1.jar",
     "modId": "hapi",
     "name": "Hybrid API",
-    "version": "1.1.3",
-    "curseForgeHash": 2216435565,
-    "modrinthHash": "18a1da3fba0b84ab6a17c74081feb2dd4aff2475"
+    "version": "1.2.1",
+    "curseForgeHash": 1677665590,
+    "modrinthHash": "5a0feb24c27ad239091b471ac9039464cbefbbb8"
   },
-  "hbm-neoforge-1.0.6-1.21.1.jar": {
-    "jarName": "hbm-neoforge-1.0.6-1.21.1.jar",
+  "hbm-neoforge-1.0.7-1.21.1.jar": {
+    "jarName": "hbm-neoforge-1.0.7-1.21.1.jar",
     "modId": "hbm",
     "name": "NTM - Continuum",
-    "version": "1.0.6",
-    "curseForgeHash": 1194194465,
-    "modrinthHash": "d9653f90047d725eae58997da603cd9417ab3020"
+    "version": "1.0.7",
+    "curseForgeHash": 3460841183,
+    "modrinthHash": "d31f73c5741fe47cccfe91edaeec7c0bc59f6c57"
   },
   "hearthandharvest-1.21.1-1.4.3.jar": {
     "jarName": "hearthandharvest-1.21.1-1.4.3.jar",
@@ -1085,53 +1093,53 @@
     "curseForgeHash": 2703224558,
     "modrinthHash": "5e67ba0a79a4a85be9ba608fc53d24eb02427017"
   },
-  "hephaestus-neoforge-1.21.1-1.0.20.jar": {
-    "jarName": "hephaestus-neoforge-1.21.1-1.0.20.jar",
+  "hephaestus-neoforge-1.21.1-1.0.21.jar": {
+    "jarName": "hephaestus-neoforge-1.21.1-1.0.21.jar",
     "modId": "hephaestus",
     "name": "Hephaestus Forge",
-    "version": "1.0.20",
-    "curseForgeHash": 43135263,
-    "modrinthHash": "dcb73dddf7d5aa0d4e58041fdd4ae434c6278a54"
+    "version": "1.0.21",
+    "curseForgeHash": 2853994983,
+    "modrinthHash": "8518f436d4ec0fe28f9bb21fdc711a5fd530619d"
   },
-  "hephaestus_tools-neoforge-1.21.1-1.0.12.jar": {
-    "jarName": "hephaestus_tools-neoforge-1.21.1-1.0.12.jar",
+  "hephaestus_tools-neoforge-1.21.1-1.0.14.jar": {
+    "jarName": "hephaestus_tools-neoforge-1.21.1-1.0.14.jar",
     "modId": "hephaestus_tools",
     "name": "Hephaestus Tools",
-    "version": "1.0.12",
-    "curseForgeHash": 2935090991,
-    "modrinthHash": "8db078a1372d3849756828f7d5d30e7b9f4bccb8"
+    "version": "1.0.14",
+    "curseForgeHash": 2638039714,
+    "modrinthHash": "2b48039f7c5e7d2ed27883b1f445e432a6864bef"
   },
-  "horseman-neoforge-1.21.1-1.5.13.jar": {
-    "jarName": "horseman-neoforge-1.21.1-1.5.13.jar",
+  "horseman-neoforge-1.21.1-1.5.14.jar": {
+    "jarName": "horseman-neoforge-1.21.1-1.5.14.jar",
     "modId": "horseman",
     "name": "Horseman",
-    "version": "1.5.13",
-    "curseForgeHash": 1616383334,
-    "modrinthHash": "e0a9fc419e471dce480000c3e663d6ccca13edc4"
+    "version": "1.5.14",
+    "curseForgeHash": 299387085,
+    "modrinthHash": "1cff9d6c622ded3a7cc1db61089b7194ab1021a5"
   },
-  "hybrid_aquatic-neoforge-1.21.1-1.7.4.jar": {
-    "jarName": "hybrid_aquatic-neoforge-1.21.1-1.7.4.jar",
+  "hybrid_aquatic-neoforge-1.21.1-1.7.5.jar": {
+    "jarName": "hybrid_aquatic-neoforge-1.21.1-1.7.5.jar",
     "modId": "hybrid_aquatic",
     "name": "Hybrid Aquatic",
-    "version": "1.7.4",
-    "curseForgeHash": 1028231412,
-    "modrinthHash": "9feffbffb1ce1a249b2002b5480ab9af56922aa6"
+    "version": "1.7.5",
+    "curseForgeHash": 3347484911,
+    "modrinthHash": "30dadd743f4c7625a4bd3a96a2eddc97ee4e4d42"
   },
-  "hybrid_aquatic_starcatcher_compat-0.6.3.jar": {
-    "jarName": "hybrid_aquatic_starcatcher_compat-0.6.3.jar",
+  "hybrid_aquatic_starcatcher_compat-0.6.6.jar": {
+    "jarName": "hybrid_aquatic_starcatcher_compat-0.6.6.jar",
     "modId": "hybrid_aquatic_starcatcher_compat",
     "name": "Hybrid Aquatic Starcatcher Compatibility",
-    "version": "0.6.3",
-    "curseForgeHash": 2912361034,
-    "modrinthHash": "446062a15332a0280bc339704c4b0526cc62c123"
+    "version": "0.6.6",
+    "curseForgeHash": 1745670584,
+    "modrinthHash": "70c0500d939444e9d46cc81d48241d4ebbe4c3f8"
   },
-  "idas-1.13.7+1.21.1-neoforge.jar": {
-    "jarName": "idas-1.13.7+1.21.1-neoforge.jar",
+  "idas-1.14.0-1.21.1-neoforge.jar": {
+    "jarName": "idas-1.14.0-1.21.1-neoforge.jar",
     "modId": "idas",
     "name": "Integrated Dungeons and Structures",
-    "version": "1.13.7+1.21.1-neoforge",
-    "curseForgeHash": 678906335,
-    "modrinthHash": "154f275823f5f949ed492ac6ce078a80fc3c759a"
+    "version": "1.14.0+1.21.1-neoforge",
+    "curseForgeHash": 2018245470,
+    "modrinthHash": "381a8d568a7b0fe9567c8be0c7aac5ce3be21d3a"
   },
   "ImmediatelyFast-NeoForge-1.6.15+1.21.1.jar": {
     "jarName": "ImmediatelyFast-NeoForge-1.6.15+1.21.1.jar",
@@ -1149,13 +1157,13 @@
     "curseForgeHash": 3836215108,
     "modrinthHash": "5cf33cd634a88ec5728668bf13421645f11fbbe4"
   },
-  "immersive_armors-1.7.6+1.21.1-neoforge.jar": {
-    "jarName": "immersive_armors-1.7.6+1.21.1-neoforge.jar",
+  "immersive_armors-1.7.7-1.21.1-neoforge.jar": {
+    "jarName": "immersive_armors-1.7.7-1.21.1-neoforge.jar",
     "modId": "immersive_armors",
     "name": "Immersive Armors",
-    "version": "1.7.6+1.21.1",
-    "curseForgeHash": 1762469187,
-    "modrinthHash": "4c5762af46c0beac0830d1f1e9c88332b120ceaa"
+    "version": "1.7.7+1.21.1",
+    "curseForgeHash": 3583560758,
+    "modrinthHash": "590dbb164c8a1a54fad3055dd220f9fbfa8ff13d"
   },
   "industrialhellscape-1.3.06.jar": {
     "jarName": "industrialhellscape-1.3.06.jar",
@@ -1165,21 +1173,21 @@
     "curseForgeHash": 1160573970,
     "modrinthHash": "6a89972da2cdff120e9fe58960082c7d2aed31aa"
   },
-  "integrated_api-neoforge-1.21.1-1.9.2.jar": {
-    "jarName": "integrated_api-neoforge-1.21.1-1.9.2.jar",
+  "integrated_api-neoforge-1.21.1-1.10.1.jar": {
+    "jarName": "integrated_api-neoforge-1.21.1-1.10.1.jar",
     "modId": "integrated_api",
     "name": "Integrated API",
-    "version": "1.9.2",
-    "curseForgeHash": 794716042,
-    "modrinthHash": "deb0bbaabc520dece9047f5527d1d6d85082bfae"
+    "version": "1.10.1",
+    "curseForgeHash": 4426111,
+    "modrinthHash": "01880bf21699d2286ca83543e743a899116af132"
   },
-  "integrated_stronghold-1.1.4+1.21.1-neoforge.jar": {
-    "jarName": "integrated_stronghold-1.1.4+1.21.1-neoforge.jar",
+  "integrated_stronghold-1.2.0-1.21.1-neoforge.jar": {
+    "jarName": "integrated_stronghold-1.2.0-1.21.1-neoforge.jar",
     "modId": "integrated_stronghold",
     "name": "Integrated Stronghold",
-    "version": "1.1.4+1.21.1-neoforge",
-    "curseForgeHash": 1736749463,
-    "modrinthHash": "9c425610a04f04d81ce9491e886c6df3fc4feac8"
+    "version": "1.2.0+1.21.1-neoforge",
+    "curseForgeHash": 1676672131,
+    "modrinthHash": "0a25c3c12fca9eb58ee5be5412dc487e11c226dc"
   },
   "irons_rpg_tweaks-2.2.3.jar": {
     "jarName": "irons_rpg_tweaks-2.2.3.jar",
@@ -1330,29 +1338,29 @@
     "curseForgeHash": 152619384,
     "modrinthHash": "540612caebec8a02a8774488e03982488b6bbba9"
   },
-  "modernfix-neoforge-5.27.27+mc1.21.1.jar": {
-    "jarName": "modernfix-neoforge-5.27.27+mc1.21.1.jar",
+  "modernfix-neoforge-5.28.0-mc1.21.1.jar": {
+    "jarName": "modernfix-neoforge-5.28.0-mc1.21.1.jar",
     "modId": "modernfix",
     "name": "ModernFix",
-    "version": "5.27.27+mc1.21.1",
-    "curseForgeHash": 1213767033,
-    "modrinthHash": "52c008540c7dc2cc451f7e939a885d7462c9ae72"
+    "version": "5.28.0+mc1.21.1",
+    "curseForgeHash": 4045512208,
+    "modrinthHash": "394ceee6751bb4139972337828d6b2fb61272a85"
   },
-  "modonomicon-1.21.1-neoforge-1.123.1.jar": {
-    "jarName": "modonomicon-1.21.1-neoforge-1.123.1.jar",
+  "modonomicon-1.21.1-neoforge-1.123.3.jar": {
+    "jarName": "modonomicon-1.21.1-neoforge-1.123.3.jar",
     "modId": "modonomicon",
     "name": "Modonomicon",
-    "version": "1.123.1",
-    "curseForgeHash": 2083867049,
-    "modrinthHash": "ae7b0b434318302d5479a9e9f9fff80477287a25"
+    "version": "1.123.3",
+    "curseForgeHash": 2538663424,
+    "modrinthHash": "20b6a603f7cb23f81189bee63786220191851a99"
   },
-  "moonlight-1.21.1-3.8.3-neoforge.jar": {
-    "jarName": "moonlight-1.21.1-3.8.3-neoforge.jar",
+  "moonlight-1.21.1-3.9.3-neoforge.jar": {
+    "jarName": "moonlight-1.21.1-3.9.3-neoforge.jar",
     "modId": "moonlight",
     "name": "Moonlight Lib",
-    "version": "1.21.1-3.8.3",
-    "curseForgeHash": 957035858,
-    "modrinthHash": "046821d548a1269164c792bab46d55798085c285"
+    "version": "1.21.1-3.9.3",
+    "curseForgeHash": 3198670760,
+    "modrinthHash": "861af69e68d5dfbf3ea1fd62a36ef96bcfbf3244"
   },
   "more_events_js-1.0.1.jar": {
     "jarName": "more_events_js-1.0.1.jar",
@@ -1450,29 +1458,29 @@
     "curseForgeHash": 1298440133,
     "modrinthHash": "33f4e7ae0577fc34537ea3a94b5f76b3af8b2168"
   },
-  "ntmadditions-0.3.0.1.jar": {
-    "jarName": "ntmadditions-0.3.0.1.jar",
+  "ntmadditions-0.5.0.1.jar": {
+    "jarName": "ntmadditions-0.5.0.1.jar",
     "modId": "ntmadditions",
     "name": "Random NTM Continuum Additions",
-    "version": "0.3.0.1",
-    "curseForgeHash": 3743200229,
-    "modrinthHash": "6c34b9088fa1802820eba52e02229912705d06ac"
+    "version": "0.5.0.1",
+    "curseForgeHash": 2361287604,
+    "modrinthHash": "0fe55f8781384b99513699e1dc9aaae696d5c0e1"
   },
-  "occultism-1.21.1-neoforge-1.227.0.jar": {
-    "jarName": "occultism-1.21.1-neoforge-1.227.0.jar",
+  "occultism-1.21.1-neoforge-1.228.0.jar": {
+    "jarName": "occultism-1.21.1-neoforge-1.228.0.jar",
     "modId": "occultism",
     "name": "Occultism",
-    "version": "1.227.0",
-    "curseForgeHash": 2769057124,
-    "modrinthHash": "ac94231b96a6dcf96bfea789099a59ea11ef25db"
+    "version": "1.228.0",
+    "curseForgeHash": 4290921754,
+    "modrinthHash": "fc022b11a2f023b5f217470e0707bf0ef76e8440"
   },
-  "OctoLib-NEOFORGE-0.6.3.2-1.21.jar": {
-    "jarName": "OctoLib-NEOFORGE-0.6.3.2-1.21.jar",
+  "OctoLib-NEOFORGE-0.6.3.3-1.21.jar": {
+    "jarName": "OctoLib-NEOFORGE-0.6.3.3-1.21.jar",
     "modId": "octolib",
     "name": "OctoLib",
-    "version": "0.6.3.2",
-    "curseForgeHash": 708767403,
-    "modrinthHash": "8d6fb9f6702dbba1e6143ac36c571f54c981b005"
+    "version": "0.6.3.3",
+    "curseForgeHash": 2085098403,
+    "modrinthHash": "13f9804713b57daf4b1f3a519dabd3225c51ef67"
   },
   "OverflowingBars-v21.1.1-1.21.1-NeoForge.jar": {
     "jarName": "OverflowingBars-v21.1.1-1.21.1-NeoForge.jar",
@@ -1537,6 +1545,14 @@
     "version": "3.0.1",
     "curseForgeHash": 2334920332,
     "modrinthHash": "4b332a546027e21fae3c77397fbec2d6a0e319e1"
+  },
+  "pipe_connector-neoforge-0.5.29.jar": {
+    "jarName": "pipe_connector-neoforge-0.5.29.jar",
+    "modId": "pipe_connector",
+    "name": "Pipe Connector",
+    "version": "0.5.29",
+    "curseForgeHash": 1298039893,
+    "modrinthHash": "578db6415a0893c6575ea58b32a35afd9a86ad14"
   },
   "Placebo-1.21.1-9.9.4.jar": {
     "jarName": "Placebo-1.21.1-9.9.4.jar",
@@ -1642,13 +1658,13 @@
     "curseForgeHash": 3931789888,
     "modrinthHash": "fd584167f1277aef5411a98a22390c65cabe6e07"
   },
-  "Quark-4.1-488.jar": {
-    "jarName": "Quark-4.1-488.jar",
+  "Quark-4.1-489.jar": {
+    "jarName": "Quark-4.1-489.jar",
     "modId": "quark",
     "name": "Quark",
-    "version": "4.1-488",
-    "curseForgeHash": 4271103394,
-    "modrinthHash": "db882304edf822719b6f582b30a25c04b7f94889"
+    "version": "4.1-489",
+    "curseForgeHash": 3996679203,
+    "modrinthHash": "c23224423393312f5feaa25e8cd869fbb44b2f77"
   },
   "QuarkOddities-1.21.1.jar": {
     "jarName": "QuarkOddities-1.21.1.jar",
@@ -1658,13 +1674,13 @@
     "curseForgeHash": 3371214977,
     "modrinthHash": "45ed64b315f2cd3e1ef103b53faded6d45ec7117"
   },
-  "quick-pack-neoforge-1.5.1+1.21.1.jar": {
-    "jarName": "quick-pack-neoforge-1.5.1+1.21.1.jar",
+  "quick-pack-neoforge-1.5.2-1.21.1.jar": {
+    "jarName": "quick-pack-neoforge-1.5.2-1.21.1.jar",
     "modId": "quick_pack",
     "name": "quick-pack",
-    "version": "1.5.1",
-    "curseForgeHash": 209187734,
-    "modrinthHash": "23a1fc2cde064de0d1d3568e8102c4b346a203b3"
+    "version": "1.5.2",
+    "curseForgeHash": 2240444809,
+    "modrinthHash": "f833d01c80bf8774e84026fb101792b4c382b3d3"
   },
   "quickstack-neoforge-1.21.1-1.jar": {
     "jarName": "quickstack-neoforge-1.21.1-1.jar",
@@ -1674,37 +1690,53 @@
     "curseForgeHash": 3499154943,
     "modrinthHash": "060911ba4df738efb56ecc4764d45c888dcc655a"
   },
-  "reeses-sodium-options-neoforge-2.2.4+mc1.21.1.jar": {
-    "jarName": "reeses-sodium-options-neoforge-2.2.4+mc1.21.1.jar",
+  "reeses-sodium-options-neoforge-2.2.7-beta.2-mc1.21.1.jar": {
+    "jarName": "reeses-sodium-options-neoforge-2.2.7-beta.2-mc1.21.1.jar",
     "modId": "reeses_sodium_options",
     "name": "Reese\u0027s Sodium Options",
-    "version": "2.2.4+mc1.21.1",
-    "curseForgeHash": 312094340,
-    "modrinthHash": "e9e6d101b31acb51539141937ad5b069ff2ccc4d"
+    "version": "2.2.7-beta.2+mc1.21.1",
+    "curseForgeHash": 2222253867,
+    "modrinthHash": "94994d7441906d6ae17c3d5bade94a1a38f9dc83"
   },
-  "reliable_advancements-6.3.5-1.21.1-neoforge.jar": {
-    "jarName": "reliable_advancements-6.3.5-1.21.1-neoforge.jar",
+  "reliable_advancements-6.4.0-1.21.1-neoforge.jar": {
+    "jarName": "reliable_advancements-6.4.0-1.21.1-neoforge.jar",
     "modId": "reliable_advancements",
     "name": "Reliable Advancements",
-    "version": "6.3.5+1.21.1",
-    "curseForgeHash": 2382964413,
-    "modrinthHash": "af6e35b9d5a44f4adf4d4370b02c4f85d32cfeaf"
+    "version": "6.4.0+1.21.1",
+    "curseForgeHash": 1829011331,
+    "modrinthHash": "4b7f048548a379a88c6231b50ad246a43dc8a04b"
   },
-  "reliable_backpacks-neoforge-1.21.1-1.9.1.jar": {
-    "jarName": "reliable_backpacks-neoforge-1.21.1-1.9.1.jar",
+  "reliable_backpacks-neoforge-1.21.1-1.10.0.jar": {
+    "jarName": "reliable_backpacks-neoforge-1.21.1-1.10.0.jar",
     "modId": "reliable_backpacks",
     "name": "Reliable Backpacks",
-    "version": "1.9.1",
-    "curseForgeHash": 424533238,
-    "modrinthHash": "0a6656ff8eb12eec04cd9ead6e0e135bfbb711c3"
+    "version": "1.10.0",
+    "curseForgeHash": 1398828489,
+    "modrinthHash": "1f3b8ecece008c61f11541b7e9eaba7c71a1ed67"
   },
-  "remi-neoforge-1.21.1-4.9.0.jar": {
-    "jarName": "remi-neoforge-1.21.1-4.9.0.jar",
+  "reliable_recipes-3.9.0-1.21.1-neoforge.jar": {
+    "jarName": "reliable_recipes-3.9.0-1.21.1-neoforge.jar",
+    "modId": "reliable_recipes",
+    "name": "Reliable Recipes",
+    "version": "3.9.0+1.21.1",
+    "curseForgeHash": 3786393073,
+    "modrinthHash": "2ad0e58194c72177659330aa58538ebeb0c9e486"
+  },
+  "reliable_remover-3.10.0-1.21.1-neoforge.jar": {
+    "jarName": "reliable_remover-3.10.0-1.21.1-neoforge.jar",
+    "modId": "reliable_remover",
+    "name": "Reliable Remover",
+    "version": "3.10.0+1.21.1",
+    "curseForgeHash": 1679524100,
+    "modrinthHash": "921e257e9f7f1913da9e33d23a332dc619235e94"
+  },
+  "remi-neoforge-1.21.1-4.9.2.jar": {
+    "jarName": "remi-neoforge-1.21.1-4.9.2.jar",
     "modId": "remi",
     "name": "Reliable EMI",
-    "version": "4.9.0",
-    "curseForgeHash": 1404071309,
-    "modrinthHash": "ac091d468a5151e72aa84eee305205b9f7d03ad0"
+    "version": "4.9.2",
+    "curseForgeHash": 3202913173,
+    "modrinthHash": "7ab9921819562a74724a31580978306e3c68b462"
   },
   "resourcefulconfig-neoforge-1.21-3.0.11.jar": {
     "jarName": "resourcefulconfig-neoforge-1.21-3.0.11.jar",
@@ -1794,21 +1826,61 @@
     "curseForgeHash": 1164716210,
     "modrinthHash": "0310135a01eeceefbc7f1ab017498a65f3ad6836"
   },
-  "sodium-extra-neoforge-0.9.5+mc1.21.1.jar": {
-    "jarName": "sodium-extra-neoforge-0.9.5+mc1.21.1.jar",
+  "sodium-extra-neoforge-0.9.6-beta.2-mc1.21.1.jar": {
+    "jarName": "sodium-extra-neoforge-0.9.6-beta.2-mc1.21.1.jar",
     "modId": "sodium_extra",
     "name": "Sodium Extra",
-    "version": "0.9.5+mc1.21.1",
-    "curseForgeHash": 1875687575,
-    "modrinthHash": "6ca433df0ad08ce8413582e75dcae7619414a068"
+    "version": "0.9.6-beta.2+mc1.21.1",
+    "curseForgeHash": 2946199175,
+    "modrinthHash": "39829ee5100cf685c5d2ca2152968782efb499a7"
   },
-  "sodium-neoforge-0.8.13+mc1.21.1.jar": {
-    "jarName": "sodium-neoforge-0.8.13+mc1.21.1.jar",
+  "sodium-neoforge-0.8.14-beta.3-mc1.21.1.jar": {
+    "jarName": "sodium-neoforge-0.8.14-beta.3-mc1.21.1.jar",
     "modId": "sodium",
     "name": "Sodium",
-    "version": "0.8.13+mc1.21.1",
-    "curseForgeHash": 1375682531,
-    "modrinthHash": "1757289be21ed18db5b0d90703fa3db1b2de5693"
+    "version": "0.8.14-beta.3+mc1.21.1",
+    "curseForgeHash": 1780139624,
+    "modrinthHash": "cce5253d0b43c20ea8bf2c5285afe71e56c3cddb"
+  },
+  "sophisticatedbackpacks-1.21.1-3.26.25.2272.jar": {
+    "jarName": "sophisticatedbackpacks-1.21.1-3.26.25.2272.jar",
+    "modId": "sophisticatedbackpacks",
+    "name": "Sophisticated Backpacks",
+    "version": "3.26.25",
+    "curseForgeHash": 1656737897,
+    "modrinthHash": "ae924997da3db26ab9ca6b83f70346f2629728c6"
+  },
+  "sophisticatedbackpackscreateintegration-1.21.1-0.2.3.194.jar": {
+    "jarName": "sophisticatedbackpackscreateintegration-1.21.1-0.2.3.194.jar",
+    "modId": "sophisticatedbackpackscreateintegration",
+    "name": "Sophisticated Backpacks Create Integration",
+    "version": "0.2.3",
+    "curseForgeHash": 2106822585,
+    "modrinthHash": "6519e78e8aff212826d650b8d803f9a23e1dc1be"
+  },
+  "sophisticatedcore-1.21.1-1.5.46.2518.jar": {
+    "jarName": "sophisticatedcore-1.21.1-1.5.46.2518.jar",
+    "modId": "sophisticatedcore",
+    "name": "Sophisticated Core",
+    "version": "1.5.46",
+    "curseForgeHash": 2021779087,
+    "modrinthHash": "2050b01cf10ac86d1fdb2d95c49691388b0c8260"
+  },
+  "sophisticatedstorage-1.21.1-1.6.27.2261.jar": {
+    "jarName": "sophisticatedstorage-1.21.1-1.6.27.2261.jar",
+    "modId": "sophisticatedstorage",
+    "name": "Sophisticated Storage",
+    "version": "1.6.27",
+    "curseForgeHash": 1352279677,
+    "modrinthHash": "5b51cf3b167466bf1a072de7ca68b7058e37c247"
+  },
+  "sophisticatedstoragecreateintegration-1.21.1-0.1.25.260.jar": {
+    "jarName": "sophisticatedstoragecreateintegration-1.21.1-0.1.25.260.jar",
+    "modId": "sophisticatedstoragecreateintegration",
+    "name": "Sophisticated Storage Create Integration",
+    "version": "0.1.25",
+    "curseForgeHash": 514802293,
+    "modrinthHash": "ab57ccabdc6bace09373584ca072b6b087e73b82"
   },
   "spark-1.10.124-neoforge.jar": {
     "jarName": "spark-1.10.124-neoforge.jar",
@@ -1826,13 +1898,13 @@
     "curseForgeHash": 219924923,
     "modrinthHash": "20c56011923ca409da8ad11e2fd9b284f28d8009"
   },
-  "starcatcher-3.3.10-NEOFORGE-1.21.1.jar": {
-    "jarName": "starcatcher-3.3.10-NEOFORGE-1.21.1.jar",
+  "starcatcher-4.4-NEOFORGE-1.21.1.jar": {
+    "jarName": "starcatcher-4.4-NEOFORGE-1.21.1.jar",
     "modId": "starcatcher",
     "name": "Starcatcher",
-    "version": "3.3.10-NEOFORGE-1.21.1",
-    "curseForgeHash": 3867158036,
-    "modrinthHash": "e3e5749556bd96d9972583d741b986f801249a3f"
+    "version": "4.4-NEOFORGE-1.21.1",
+    "curseForgeHash": 4224535761,
+    "modrinthHash": "160a6fd24a4dac04a9185efeb261cd8846895dcc"
   },
   "structure_layout_optimizer-neoforge-1.0.13.jar": {
     "jarName": "structure_layout_optimizer-neoforge-1.0.13.jar",
@@ -1842,13 +1914,13 @@
     "curseForgeHash": 3279606928,
     "modrinthHash": "f6c9a3393e9b833ca4671c093c38fccabcdaea0d"
   },
-  "structureessentials-1.21.1-5.1.jar": {
-    "jarName": "structureessentials-1.21.1-5.1.jar",
+  "structureessentials-1.21.1-5.2.jar": {
+    "jarName": "structureessentials-1.21.1-5.2.jar",
     "modId": "structureessentials",
     "name": "Structure Essentials mod",
-    "version": "5.1",
-    "curseForgeHash": 591468820,
-    "modrinthHash": "03ec260f12627af514e0cf4644e03cb1975aab18"
+    "version": "5.2",
+    "curseForgeHash": 2607886158,
+    "modrinthHash": "c258e69261a5f146bf0edea6cc53f14025ee8ef9"
   },
   "StylishEffects-v21.1.3-1.21.1-NeoForge.jar": {
     "jarName": "StylishEffects-v21.1.3-1.21.1-NeoForge.jar",
@@ -1858,21 +1930,21 @@
     "curseForgeHash": 1256369400,
     "modrinthHash": "83f764d776e2093d4e822fe784d4b17bc76c1815"
   },
-  "supplementaries-1.21.1-4.1.2-neoforge.jar": {
-    "jarName": "supplementaries-1.21.1-4.1.2-neoforge.jar",
+  "supplementaries-1.21.1-4.1.4-neoforge.jar": {
+    "jarName": "supplementaries-1.21.1-4.1.4-neoforge.jar",
     "modId": "supplementaries",
     "name": "Supplementaries",
-    "version": "1.21.1-4.1.2",
-    "curseForgeHash": 3814787694,
-    "modrinthHash": "3db306bd16084a6773dc921ff9baed8bbf600f34"
+    "version": "1.21.1-4.1.4",
+    "curseForgeHash": 1674906966,
+    "modrinthHash": "61932662ec2d95634a7685543a58b2cc99125e11"
   },
   "thaumaturge-1.21.1-NeoForge-1.1.1.jar": {
     "jarName": "thaumaturge-1.21.1-NeoForge-1.1.1.jar",
     "modId": "thaumaturge",
     "name": "Thaumaturge",
     "version": "1.1.1",
-    "curseForgeHash": 4150422027,
-    "modrinthHash": "4ad99b1d664b4557aeca973bdd7fe8da038c9452"
+    "curseForgeHash": 1347157154,
+    "modrinthHash": "9883134cb9b99ce0d6f7ee693dccc71a584c09ae"
   },
   "ToastControl-1.21.1-9.0.1.jar": {
     "jarName": "ToastControl-1.21.1-9.0.1.jar",
@@ -1962,13 +2034,13 @@
     "curseForgeHash": 61099787,
     "modrinthHash": "a03b6bd7d05bb1955036a9cd37e0e14121193d3e"
   },
-  "worldweaver-21.0.31.jar": {
-    "jarName": "worldweaver-21.0.31.jar",
+  "worldweaver-21.0.35.jar": {
+    "jarName": "worldweaver-21.0.35.jar",
     "modId": "wover",
     "name": "WorldWeaver",
-    "version": "21.0.31",
-    "curseForgeHash": 2362520673,
-    "modrinthHash": "6cc9559a6efcad4c13e6b74115019a522954fb0e"
+    "version": "21.0.35",
+    "curseForgeHash": 2893678367,
+    "modrinthHash": "ac944ae344588236924bc20d5c11aee48aee6b26"
   },
   "wunderlib-21.0.11.jar": {
     "jarName": "wunderlib-21.0.11.jar",
@@ -2042,13 +2114,13 @@
     "curseForgeHash": 2841068103,
     "modrinthHash": "6a14e1d8201f068ca87ef8333e471c5378955906"
   },
-  "Zeta-1.1-40.jar": {
-    "jarName": "Zeta-1.1-40.jar",
+  "Zeta-1.1-41.jar": {
+    "jarName": "Zeta-1.1-41.jar",
     "modId": "zeta",
     "name": "Zeta",
-    "version": "1.1-40",
-    "curseForgeHash": 2109350600,
-    "modrinthHash": "72f6efe421cfc0547c774ae8241d727b7d996754"
+    "version": "1.1-41",
+    "curseForgeHash": 875806314,
+    "modrinthHash": "494fda38fd83341e5b72d026e79218e61c2d9212"
   },
   "zfastnoise-1.0.13+1.21.1+neoforge.jar": {
     "jarName": "zfastnoise-1.0.13+1.21.1+neoforge.jar",

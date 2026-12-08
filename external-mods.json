@@ -19,15 +19,6 @@
       "hash": "6bd60f344337fedf219e891b2e805211f06ae6fb"
     },
     {
-      "name": "Random NTM Additions",
-      "filename": "ntmadditions-0.3.0.1.jar",
-      "url": "https://mods.deepa.cat/angel/packmods/ntmadditions-0.3.0.1.jar",
-      "category": "mods",
-      "side": "both",
-      "hash-format": "sha1",
-      "hash": "6c34b9088fa1802820eba52e02229912705d06ac"
-    },
-    {
       "name": "Better End Biome Fix",
       "filename": "endbiomefix-1.0.0.jar",
       "url": "https://mods.deepa.cat/angel/packmods/endbiomefix-1.0.0.jar",
@@ -38,12 +29,12 @@
     },
     {
       "name": "Thaumaturge",
-      "filename": "thaumaturge-1.21.1-NeoForge-1.1.1.jar",
-      "url": "https://mods.deepa.cat/angel/packmods/thaumaturge-1.21.1-NeoForge-1.1.1.jar",
+      "filename": "thaumaturge-1.21.1-NeoForge-1.1.1deepanew1.jar",
+      "url": "https://mods.deepa.cat/angel/packmods/thaumaturge-1.21.1-NeoForge-1.1.1deepanew1.jar",
       "category": "mods",
       "side": "both",
       "hash-format": "sha1",
-      "hash": "4ad99b1d664b4557aeca973bdd7fe8da038c9452"
+      "hash": "9883134cb9b99ce0d6f7ee693dccc71a584c09ae"
     }
   ]
 }

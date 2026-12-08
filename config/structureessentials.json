@@ -57,7 +57,13 @@
     // Default: 32 blocks, range 16-512
     "minimumStructureDistance": 32,
     "enabled": false,
-    "logOverlaps": false
+    "logOverlaps": false,
+    "minimumStructureDistanceBlackList": {
+      // Blacklist of structure IDs which ignore minimum distance to other structures and thus always get placed.
+      // Use exact structure id or modname:* as wildcard for all structures of that mod. Example format: ["minecraft:stronghold", "minecraft:*"]. 
+      // Default: ["minecraft:stronghold"]
+      "blacklist": []
+    }
   },
 
   "autoBiomeCompat": {

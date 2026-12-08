@@ -111,7 +111,7 @@ ServerEvents.recipes(e => {
         "L": "ae2:logic_processor"
     }).id("kubejs:ae2/crafting/molecular_assembler")
 
-    e.remove({ id: "ae2:network/parts/interface" })
+    e.remove({ id: "ae2:network/blocks/interfaces_interface" })
     e.shaped("ae2:interface", [
         "SSS",
         "CLC",
