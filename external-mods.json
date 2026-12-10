@@ -37,6 +37,15 @@
       "hash": "a0fac8d8c17029aa2476cf5beca5770ecc8cec7b"
     },
     {
+      "name": "hybrid api (hapi)",
+      "filename": "hapi-neoforge-1.21.1-1.2.1.jar",
+      "url": "https://mods.deepa.cat/angel/packmods/hapi-neoforge-1.21.1-1.2.1.jar",
+      "category": "mods",
+      "side": "both",
+      "hash-format": "sha1",
+      "hash": "5a0feb24c27ad239091b471ac9039464cbefbbb8"
+    }
+    {
       "name": "Thaumaturge",
       "filename": "thaumaturge-1.21.1-NeoForge-1.1.1deepanew1.jar",
       "url": "https://mods.deepa.cat/angel/packmods/thaumaturge-1.21.1-NeoForge-1.1.1deepanew1.jar",

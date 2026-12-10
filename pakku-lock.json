@@ -5152,46 +5152,6 @@
             ]
         },
         {
-            "pakku_id": "7LVgIXitxwZwMFIB",
-            "type": "MOD",
-            "slug": {
-                "curseforge": "hybrid-api"
-            },
-            "name": {
-                "curseforge": "Hybrid API [HAPI]"
-            },
-            "id": {
-                "curseforge": "883374"
-            },
-            "redistributable": false,
-            "files": [
-                {
-                    "type": "curseforge",
-                    "file_name": "hapi-neoforge-1.21.1-1.2.1.jar",
-                    "mc_versions": [
-                        "1.21.1"
-                    ],
-                    "loaders": [
-                        "neoforge"
-                    ],
-                    "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/1006/9179/hapi-neoforge-1.21.1-1.2.1.jar",
-                    "id": "10069179",
-                    "parent_id": "883374",
-                    "hashes": {
-                        "sha1": "5a0feb24c27ad239091b471ac9039464cbefbbb8",
-                        "md5": "7780dfe7de1473247892583a0a5b28dd"
-                    },
-                    "required_dependencies": [
-                        "388172",
-                        "351264"
-                    ],
-                    "size": 725135,
-                    "date_published": "2026-12-05T21:47:14.657Z"
-                }
-            ]
-        },
-        {
             "pakku_id": "Ew1bollL6WOa0jMw",
             "type": "MOD",
             "slug": {
