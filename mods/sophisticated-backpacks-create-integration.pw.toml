@@ -1,0 +1,13 @@
+name = "Sophisticated Backpacks Create Integration"
+filename = "sophisticatedbackpackscreateintegration-1.21.1-0.2.3.194.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/9151/543/sophisticatedbackpackscreateintegration-1.21.1-0.2.3.194.jar"
+hash-format = "sha1"
+hash = "6519e78e8aff212826d650b8d803f9a23e1dc1be"
+
+[update]
+[update.curseforge]
+project-id = 1238567
+file-id = 9151543

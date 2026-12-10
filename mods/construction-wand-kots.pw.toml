@@ -1,0 +1,13 @@
+name = "Construction Wand - KOTS"
+filename = "constructionwand-kots-1.21.1-2.16.14.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/9746/167/constructionwand-kots-1.21.1-2.16.14.jar"
+hash-format = "sha1"
+hash = "93222441f35d2381908f8b1ad043e2665b00e4b3"
+
+[update]
+[update.curseforge]
+project-id = 1382688
+file-id = 9746167

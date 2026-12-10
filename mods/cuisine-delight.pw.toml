@@ -1,0 +1,13 @@
+name = "Cuisine Delight"
+filename = "cuisinedelight-1.2.11.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/10157/603/cuisinedelight-1.2.11.jar"
+hash-format = "sha1"
+hash = "bf3c88f740e709fdaaeaaf839ef78615e70d0aee"
+
+[update]
+[update.curseforge]
+project-id = 893541
+file-id = 10157603

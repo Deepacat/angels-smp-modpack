@@ -1,0 +1,55 @@
+{
+  "title": "Basic Oil Processing",
+  "description": [
+    {
+      "type": "divider"
+    },
+    "Before &bCrude Oil&r can be processed, it must be heated up in a &3Boiler&r.",
+    "",
+    "The &3Oil Refinery&r splits Hot Crude Oil (or later on &bCracked&r) into four different fluid products and one solid byproduct.",
+    "",
+    "After that, those fluids can be sent through a &3Fractioning Tower&r to obtain different kinds of fuels, such as &bKerosene&r and &bDiesel&r. A &3Fractioning Tower Seperator&r can be used to stack fractioning towers ontop of eachother.",
+    "",
+    "It is recommended that the wiki is checked out.",
+    {
+      "buttons": [
+        {
+          "label": "https://nucleartech.wiki/wiki/Guide:_Petroleum_Processing",
+          "click": {
+            "action": "open_url",
+            "value": "https://nucleartech.wiki/wiki/Guide:_Petroleum_Processing"
+          }
+        }
+      ],
+      "type": "button"
+    },
+    {
+      "type": "divider"
+    },
+    "Optional items (not required):",
+    {
+      "items": [
+        "hbm:machine_fraction_tower"
+      ],
+      "type": "item"
+    }
+  ],
+  "icon": "hbm:machine_refinery",
+  "x": 11,
+  "y": 6.5,
+  "deps": {
+    "all": [
+      "oq_ntm_early_game/analog_circuit",
+      "oq_ntm_early_game/boiler_and_steam_condenser",
+      "oq_ntm_oil/derrick",
+      "oq_ntm_early_game/arc_welder"
+    ]
+  },
+  "tasks": [
+    {
+      "item": "hbm:machine_refinery",
+      "type": "item"
+    }
+  ],
+  "size": 2.0
+}

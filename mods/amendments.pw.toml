@@ -1,0 +1,13 @@
+name = "Amendments"
+filename = "amendments-1.21-2.3.6-neoforge.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/10172/43/amendments-1.21-2.3.6-neoforge.jar"
+hash-format = "sha1"
+hash = "c48dd5fccabf4089ac43767b5efc0575456c35d5"
+
+[update]
+[update.curseforge]
+project-id = 896746
+file-id = 10172043

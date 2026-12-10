@@ -1,0 +1,13 @@
+name = "XaeroPlus"
+filename = "XaeroPlus-2.37.3-neoforge-1.21.1-WM1.47.0-MM26.6.0.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/10133/670/XaeroPlus-2.37.3-neoforge-1.21.1-WM1.47.0-MM26.6.0.jar"
+hash-format = "sha1"
+hash = "17a0c109604b2b206b2624997886cdbc9b2d56ec"
+
+[update]
+[update.curseforge]
+project-id = 866084
+file-id = 10133670

@@ -1,0 +1,13 @@
+name = "Reliable Recipes"
+filename = "reliable_recipes-3.9.1-1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/10171/166/reliable_recipes-3.9.1-1.21.1-neoforge.jar"
+hash-format = "sha1"
+hash = "b91bc278a7ca1a195079bda48d5a983edbae9dc0"
+
+[update]
+[update.curseforge]
+project-id = 1414959
+file-id = 10171166

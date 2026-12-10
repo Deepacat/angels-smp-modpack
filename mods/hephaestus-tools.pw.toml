@@ -1,0 +1,13 @@
+name = "Hephaestus Tools"
+filename = "hephaestus_tools-neoforge-1.21.1-1.0.14.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/9784/733/hephaestus_tools-neoforge-1.21.1-1.0.14.jar"
+hash-format = "sha1"
+hash = "2b48039f7c5e7d2ed27883b1f445e432a6864bef"
+
+[update]
+[update.curseforge]
+project-id = 1725286
+file-id = 9784733

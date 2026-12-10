@@ -1,0 +1,13 @@
+name = "Modonomicon"
+filename = "modonomicon-1.21.1-neoforge-1.123.3.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/10095/804/modonomicon-1.21.1-neoforge-1.123.3.jar"
+hash-format = "sha1"
+hash = "20b6a603f7cb23f81189bee63786220191851a99"
+
+[update]
+[update.curseforge]
+project-id = 538392
+file-id = 10095804

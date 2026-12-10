@@ -1,0 +1,13 @@
+name = "wd's Selling Bin"
+filename = "selling_bin-2.0-NEOFORGE-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/10143/110/selling_bin-2.0-NEOFORGE-1.21.1.jar"
+hash-format = "sha1"
+hash = "a704479c4cf8eed112bb8f6967da284300ef54f7"
+
+[update]
+[update.curseforge]
+project-id = 1483881
+file-id = 10143110

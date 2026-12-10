@@ -1,0 +1,13 @@
+name = "Immersive Armors"
+filename = "immersive_armors-1.7.7-1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/9857/606/immersive_armors-1.7.7-1.21.1-neoforge.jar"
+hash-format = "sha1"
+hash = "590dbb164c8a1a54fad3055dd220f9fbfa8ff13d"
+
+[update]
+[update.curseforge]
+project-id = 580681
+file-id = 9857606

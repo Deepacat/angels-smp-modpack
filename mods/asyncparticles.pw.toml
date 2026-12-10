@@ -1,0 +1,13 @@
+name = "AsyncParticles"
+filename = "AsyncParticles-21.1.4.14-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/9771/465/AsyncParticles-21.1.4.14-1.21.1.jar"
+hash-format = "sha1"
+hash = "6000df535465f3fbf3242c84229ab16968164d03"
+
+[update]
+[update.curseforge]
+project-id = 1215753
+file-id = 9771465

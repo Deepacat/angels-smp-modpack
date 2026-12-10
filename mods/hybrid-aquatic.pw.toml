@@ -1,0 +1,13 @@
+name = "Hybrid Aquatic"
+filename = "hybrid_aquatic-neoforge-1.21.1-1.7.5.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/10067/964/hybrid_aquatic-neoforge-1.21.1-1.7.5.jar"
+hash-format = "sha1"
+hash = "30dadd743f4c7625a4bd3a96a2eddc97ee4e4d42"
+
+[update]
+[update.curseforge]
+project-id = 834427
+file-id = 10067964

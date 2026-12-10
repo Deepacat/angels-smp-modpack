@@ -1,0 +1,13 @@
+name = "Quark"
+filename = "Quark-4.1-489.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/9804/438/Quark-4.1-489.jar"
+hash-format = "sha1"
+hash = "c23224423393312f5feaa25e8cd869fbb44b2f77"
+
+[update]
+[update.curseforge]
+project-id = 243121
+file-id = 9804438

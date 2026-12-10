@@ -1,0 +1,13 @@
+name = "Sophisticated Core"
+filename = "sophisticatedcore-1.21.1-1.5.49.2524.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/10157/968/sophisticatedcore-1.21.1-1.5.49.2524.jar"
+hash-format = "sha1"
+hash = "a5797277d2a948d8f05bb5848b896fbc266cb7aa"
+
+[update]
+[update.curseforge]
+project-id = 618298
+file-id = 10157968

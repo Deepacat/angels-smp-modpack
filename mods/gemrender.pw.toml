@@ -1,0 +1,13 @@
+name = "GemRender"
+filename = "gemrender-0.2.0.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/10182/64/gemrender-0.2.0.jar"
+hash-format = "sha1"
+hash = "f0aa52f3c4f0cca6093c5e59d841843271d18513"
+
+[update]
+[update.curseforge]
+project-id = 1735539
+file-id = 10182064

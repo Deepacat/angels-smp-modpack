@@ -1,0 +1,13 @@
+name = "Balm"
+filename = "balm-neoforge-1.21.1-21.0.68.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/10032/224/balm-neoforge-1.21.1-21.0.68.jar"
+hash-format = "sha1"
+hash = "be8a1146d9d551edb115096c3045711360775fb0"
+
+[update]
+[update.curseforge]
+project-id = 531761
+file-id = 10032224

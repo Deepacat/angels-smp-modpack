@@ -1,0 +1,13 @@
+name = "Friends&Foes (Forge/NeoForge)"
+filename = "friendsandfoes-neoforge-5.0.7-mc1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/10169/687/friendsandfoes-neoforge-5.0.7-mc1.21.1.jar"
+hash-format = "sha1"
+hash = "dca246bb55171d17f01798dfa3d87ccc4ef5611e"
+
+[update]
+[update.curseforge]
+project-id = 602059
+file-id = 10169687

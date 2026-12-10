@@ -1,0 +1,13 @@
+name = "Ender Trigon Unofficial"
+filename = "ender_trigon_unofficial-1.21.1-neoforge-1.0.4.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/10079/180/ender_trigon_unofficial-1.21.1-neoforge-1.0.4.jar"
+hash-format = "sha1"
+hash = "1f90c82c5dd3ed9a2867071c08b14bd974e57520"
+
+[update]
+[update.curseforge]
+project-id = 1630768
+file-id = 10079180

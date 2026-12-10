@@ -1,0 +1,13 @@
+name = "Guard Villagers"
+filename = "guardvillagers-2.4.13-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/10049/671/guardvillagers-2.4.13-1.21.1.jar"
+hash-format = "sha1"
+hash = "62ed676c45f5a00eb872b0109229f66c16f4d9af"
+
+[update]
+[update.curseforge]
+project-id = 360203
+file-id = 10049671

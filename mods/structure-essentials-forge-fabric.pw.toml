@@ -1,0 +1,13 @@
+name = "Structure Essentials"
+filename = "structureessentials-1.21.1-5.2.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/10089/600/structureessentials-1.21.1-5.2.jar"
+hash-format = "sha1"
+hash = "c258e69261a5f146bf0edea6cc53f14025ee8ef9"
+
+[update]
+[update.curseforge]
+project-id = 832882
+file-id = 10089600

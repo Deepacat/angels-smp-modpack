@@ -1,0 +1,13 @@
+name = "Horseman"
+filename = "horseman-neoforge-1.21.1-1.5.15.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/10125/763/horseman-neoforge-1.21.1-1.5.15.jar"
+hash-format = "sha1"
+hash = "0555c81a7c648a6352c54a7628db58e1f712b536"
+
+[update]
+[update.curseforge]
+project-id = 1082085
+file-id = 10125763

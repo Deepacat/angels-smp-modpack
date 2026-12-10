@@ -1,0 +1,13 @@
+name = "Ember's Questing"
+filename = "embersquesting-neoforge-1.21.1-1.12.0.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/10155/68/embersquesting-neoforge-1.21.1-1.12.0.jar"
+hash-format = "sha1"
+hash = "8fc6ab96a18a0facae35628ee3f91c8566ded1b1"
+
+[update]
+[update.curseforge]
+project-id = 1752806
+file-id = 10155068

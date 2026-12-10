@@ -1,0 +1,13 @@
+name = "Estrogen"
+filename = "estrogen-6.0.13-1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/9789/171/estrogen-6.0.13-1.21.1-neoforge.jar"
+hash-format = "sha1"
+hash = "056616f0d75cdc02dea76ef8e309aa509d4dc2b9"
+
+[update]
+[update.curseforge]
+project-id = 850410
+file-id = 9789171

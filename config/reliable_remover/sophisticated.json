@@ -1,0 +1,19 @@
+[
+  {
+    "action": "remove",
+    "patterns": [
+      "/sophisticated.*stack_upgrade.*conversion.*/",
+
+      "/sophisticated.*to_netherite_tier_upgrade.*/",
+
+      "/sophisticated.*netherite_chest.*/",
+      "/sophisticated.*netherite_barrel.*/",
+      "/sophisticated.*netherite_shulker.*/",
+
+      "/sophisticated.*stack_upgrade_tier_2.*/",
+      "/sophisticated.*stack_upgrade_tier_3.*/",
+      "/sophisticated.*stack_upgrade_tier_4.*/",
+      "/sophisticated.*stack_upgrade_tier_5.*/"
+    ]
+  }
+]

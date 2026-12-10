@@ -1,0 +1,13 @@
+name = "Reliable Advancements"
+filename = "reliable_advancements-6.4.0-1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/9707/985/reliable_advancements-6.4.0-1.21.1-neoforge.jar"
+hash-format = "sha1"
+hash = "4b7f048548a379a88c6231b50ad246a43dc8a04b"
+
+[update]
+[update.curseforge]
+project-id = 1527472
+file-id = 9707985

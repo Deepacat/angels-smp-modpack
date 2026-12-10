@@ -1,0 +1,13 @@
+name = "Clutter No More"
+filename = "clutternomore-neoforge-3.1.5-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/10146/67/clutternomore-neoforge-3.1.5-1.21.1.jar"
+hash-format = "sha1"
+hash = "adcf7f9a411c5e170ba513f5e967013b387f17a9"
+
+[update]
+[update.curseforge]
+project-id = 1339454
+file-id = 10146067

@@ -1,0 +1,13 @@
+name = "Starcatcher"
+filename = "starcatcher-4.4-NEOFORGE-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/9977/788/starcatcher-4.4-NEOFORGE-1.21.1.jar"
+hash-format = "sha1"
+hash = "160a6fd24a4dac04a9185efeb261cd8846895dcc"
+
+[update]
+[update.curseforge]
+project-id = 1357603
+file-id = 9977788

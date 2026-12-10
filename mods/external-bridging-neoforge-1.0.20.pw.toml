@@ -1,0 +1,8 @@
+name = "discord chat bridging"
+filename = "bridging-neoforge-1.0.20.jar"
+side = "both"
+
+[download]
+url = "https://mods.deepa.cat/angel/packmods/bridging-neoforge-1.0.20.jar"
+hash-format = "sha1"
+hash = "eeaab559f998b48e43e418158cbf53b31cd703ec"

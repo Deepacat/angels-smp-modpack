@@ -1,0 +1,32 @@
+{
+  "title": "Enchanting overhaul",
+  "subtitle": "Matrix & More expensive",
+  "description": [
+    "Enchanting has it's system replaced by quark matrix enchanting, and it is heavily nerfed",
+    "",
+    "While enchanting a base item, it is difficult to get very far in enchanting it (Has been limited greatly)",
+    "",
+    "Book enchanting is slightly buffed",
+    "",
+    "This is intended to make enchants much more valuable and harder to obtain",
+    "",
+    "You can influence the chance for certain enchant pieces using candles, up to candles can be used at once",
+    "",
+    "By viewing a book in your recipe viewer OR uses for the matrix enchanting table, you can see which enchants are boosted by different candle colours."
+  ],
+  "icon": "minecraft:enchanting_table",
+  "x": 1,
+  "y": 3,
+  "deps": {
+    "all": [
+      "vanilla_changes/changes_to_vanilla_mechanics"
+    ]
+  },
+  "tasks": [
+    {
+      "tag": "c:enchanting_tables",
+      "type": "item"
+    }
+  ],
+  "shape": "circle"
+}

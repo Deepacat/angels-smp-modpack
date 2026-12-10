@@ -1,0 +1,13 @@
+name = "Hephaestus Forge"
+filename = "hephaestus-neoforge-1.21.1-1.0.21.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/9694/134/hephaestus-neoforge-1.21.1-1.0.21.jar"
+hash-format = "sha1"
+hash = "8518f436d4ec0fe28f9bb21fdc711a5fd530619d"
+
+[update]
+[update.curseforge]
+project-id = 1542467
+file-id = 9694134

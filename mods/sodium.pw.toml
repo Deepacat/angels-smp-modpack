@@ -1,0 +1,13 @@
+name = "Sodium"
+filename = "sodium-neoforge-0.8.15-mc1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/10139/633/sodium-neoforge-0.8.15-mc1.21.1.jar"
+hash-format = "sha1"
+hash = "68c5a80d9b4d9a11ff585862cc2ad4b5d44f1d2e"
+
+[update]
+[update.curseforge]
+project-id = 394468
+file-id = 10139633

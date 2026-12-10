@@ -1,0 +1,13 @@
+name = "Flerovium"
+filename = "flerovium-neoforge-1.21.1-1.2.1-all.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/9810/57/flerovium-neoforge-1.21.1-1.2.1-all.jar"
+hash-format = "sha1"
+hash = "d2b939556fec04a6da6e517a5e857e6dabe9e364"
+
+[update]
+[update.curseforge]
+project-id = 1142875
+file-id = 9810057

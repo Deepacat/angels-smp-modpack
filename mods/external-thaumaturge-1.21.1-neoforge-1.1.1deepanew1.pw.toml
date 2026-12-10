@@ -1,0 +1,8 @@
+name = "Thaumaturge"
+filename = "thaumaturge-1.21.1-NeoForge-1.1.1deepanew1.jar"
+side = "both"
+
+[download]
+url = "https://mods.deepa.cat/angel/packmods/thaumaturge-1.21.1-NeoForge-1.1.1deepanew1.jar"
+hash-format = "sha1"
+hash = "9883134cb9b99ce0d6f7ee693dccc71a584c09ae"

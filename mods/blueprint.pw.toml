@@ -1,0 +1,13 @@
+name = "Blueprint"
+filename = "blueprint-1.21.1-8.2.2.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/10148/149/blueprint-1.21.1-8.2.2.jar"
+hash-format = "sha1"
+hash = "574d1562cd31dcab77591cd53193a4eb57b080c6"
+
+[update]
+[update.curseforge]
+project-id = 382216
+file-id = 10148149
