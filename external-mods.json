@@ -1,6 +1,15 @@
 {
   "mods": [
     {
+      "name": "discord chat bridging",
+      "filename": "bridging-neoforge-1.0.20.jar",
+      "url": "https://mods.deepa.cat/angel/packmods/bridging-neoforge-1.0.20.jar",
+      "category": "mods",
+      "side": "both",
+      "hash-format": "sha1",
+      "hash": "eeaab559f998b48e43e418158cbf53b31cd703ec"
+    },
+    {
       "name": "CC-Tweaked",
       "filename": "cc-tweaked-1.21.1-forge-1.121.0.jar",
       "url": "https://mods.deepa.cat/angel/packmods/cc-tweaked-1.21.1-forge-1.121.0.jar",
