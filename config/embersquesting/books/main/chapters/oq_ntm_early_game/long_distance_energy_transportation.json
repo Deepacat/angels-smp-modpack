@@ -1,6 +1,5 @@
 {
   "title": "Long Distance Energy Transportation",
-  "icon": "hbm:substation",
   "description": [
     {
       "type": "divider"
@@ -11,9 +10,9 @@
     "",
     "These Pylons can prove useful as favorable &eBedrock Ore&r or &eOil deposits&r may be located far away from the main base."
   ],
+  "icon": "hbm:substation",
   "x": 18.5,
   "y": 24.5,
-  "size": 2,
   "deps": {
     "all": [
       "oq_ntm_early_game/chemical_plant",
@@ -23,7 +22,6 @@
   "tasks": [
     {
       "item": "hbm:red_pylon_large",
-      "count": 1,
       "type": "item"
     },
     {
@@ -33,8 +31,8 @@
     },
     {
       "item": "hbm:wiring_red_copper",
-      "count": 1,
       "type": "item"
     }
-  ]
+  ],
+  "size": 2.0
 }

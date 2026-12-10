@@ -215,7 +215,7 @@
     "I:oilPerBedrockDeposit": 100,
     "I:gasPerBedrockDepositMin": 10,
     "I:gasPerBedrockDepositMax": 50,
-    "I:destructionRange": 75
+    "I:destructionRange": 10
   },
   "mhd-turbine": {
     "L:minimumPlasma": 5000000

@@ -12,42 +12,7 @@
     "",
     "You can influence the chance for certain enchant pieces using candles, up to candles can be used at once",
     "",
-    "§7§nSee next page for which enchants the candle colors influence",
-    {
-      "style": "page",
-      "type": "divider"
-    },
-    "White§r: Unbreaking",
-    "",
-    "§l§7Light Gray§r: Fire Protection",
-    "",
-    "§l§8Gray§r: Knockback, Punch",
-    "",
-    "§0Black§r: Feather Falling",
-    "",
-    "§l&#563A00Brown§r: Looting, Fortune, Luck of the Sea",
-    "",
-    "§l§cRed§r: Blast Protection",
-    "",
-    "§l&#FF6F01Orange§r: Silk Touch, Channeling",
-    "",
-    "§l§eYellow§r: Bane of Arthropods",
-    "",
-    "§l§aLime§r: Protection",
-    "",
-    "§l§2Green§r: Respiration, Loyalty, Infinity",
-    "",
-    "§l§3Cyan§r: Sweeping Edge, Multishot",
-    "",
-    "§l§bLight Blue§r: Efficiency, Sharpness, Lure, Power, Impaling, Quick Charge",
-    "",
-    "§l§9Blue§r: Aqua Affinity, Depth Strider, Riptide",
-    "",
-    "§l&#AA19A0Purple§r: Thorns, Piercing",
-    "",
-    "§l§dMagenta§r: Fire Aspect, Flame",
-    "",
-    "§l&#FF9DE7Pink§r: Smite, Projectile Protection"
+    "By viewing a book in your recipe viewer OR uses for the matrix enchanting table, you can see which enchants are boosted by different candle colours."
   ],
   "icon": "minecraft:enchanting_table",
   "x": 1,
@@ -59,7 +24,7 @@
   },
   "tasks": [
     {
-      "item": "minecraft:enchanting_table",
+      "tag": "c:enchanting_tables",
       "type": "item"
     }
   ],
